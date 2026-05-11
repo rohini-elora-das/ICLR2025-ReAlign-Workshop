@@ -1,6 +1,9 @@
 # Triplet-Based Representation Alignment for Theory-of-Mind Stories
 
-This project reproduces the pipeline described in `63_Representation_alignment_in.pdf`: collect triplet similarity judgments over Theory-of-Mind stories, train a projection over frozen language-model embeddings with triplet loss, and inspect the resulting distance matrices for conceptual clustering.
+Code to reproduce the results presented in "REPRESENTATION-ALIGNMENT IN THEORY-OF-MIND
+TASKS ACROSS LANGUAGE MODELS/AGENTS" in ICLR 2025 ReAlign Workshop.
+
+Collect triplet similarity judgments over Theory-of-Mind stories, train a projection over frozen language-model embeddings with triplet loss, and inspect the resulting distance matrices for conceptual clustering.
 
 ## Pipeline
 
