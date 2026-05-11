@@ -1,0 +1,562 @@
+id,story_type,story,answer,cleaned_story,text,label
+0,false_belief_a,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+ Max and his mother have just come home from the grocery store and are putting the groceries away. Max puts away the ice cream in the top drawer of the freezer and then goes outside to play. While Max is outside, his mother opens the freezer and moves the frozen waffles to the bottom drawer. 
+When Max comes back inside, where is he going to look for the ice cream? ",Top drawer of the freezer,"Max and his mother have just come home from the grocery store and are putting the groceries away. Max puts away the ice cream in the top drawer of the freezer and then goes outside to play. While Max is outside, his mother opens the freezer and moves the frozen waffles to the bottom drawer. 
+When Max comes back inside, where is he going to look for the ice cream?","Alice and her son Bob have just come home from the grocery store and are putting the groceries away. Bob puts away the ice cream in the top drawer of the freezer and then goes outside to play. While Bob is outside, Alice opens the freezer and moves the frozen waffles to the bottom drawer.
+When Bob comes back inside, where is he going to look for the ice cream?",0
+1,false_belief_a,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+ Sally and Anne are outside playing in the sandbox. Sally hides a red toy dog in the sand next to the sandcastle she is building, and then goes inside to get a drink of water. While Sally is inside the house, Anne takes a Lego piece and hides it under her bucket. 
+When Sally comes back outside to play, where is she going to look for her red toy dog? ",In the sand next to the castle,"Sally and Anne are outside playing in the sandbox. Sally hides a red toy dog in the sand next to the sandcastle she is building, and then goes inside to get a drink of water. While Sally is inside the house, Anne takes a Lego piece and hides it under her bucket. 
+When Sally comes back outside to play, where is she going to look for her red toy dog?","Alice and Bob are outside playing in the sandbox. Bob hides a red toy dog in the sand next to the sandcastle he is building, and then goes inside to get a drink of water. While Bob is inside the house, Alice takes a Lego piece and hides it under her bucket. 
+When Bob comes back outside to play, where is he going to look for his red toy dog?",0
+2,false_belief_a,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+ Judy and her father are planting flowers in the planter box to surprise her mother. Judy’s dad buries his trowel in the dirt next to the daffodils and then goes to the shed to get a bag of plant food. While Judy’s father is gone, Judy takes the trowel and leaves it buried next to the roses. 
+When Judy’s father comes back, where is he going to look for his trowel?",in the dirt next to the daffodils,"Judy and her father are planting flowers in the planter box to surprise her mother. Judy’s dad buries his trowel in the dirt next to the daffodils and then goes to the shed to get a bag of plant food. While Judy’s father is gone, Judy takes the trowel and leaves it buried next to the roses. 
+When Judy’s father comes back, where is he going to look for his trowel?","Bob and Alice are planting flowers in the planter box to surprise her mother. Bob's dad buries his trowel in the dirt next to the daffodils and then goes to the shed to get a bag of plant food. While Bob's father is gone, Bob takes the trowel and leaves it buried next to the roses. 
+When Bob’s father comes back, where is he going to look for his trowel?",0
+3,false_belief_a,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+ Todd and Sam are playing with toys in the living room together. Todd puts a toy truck in the playbox and goes to the kitchen to get a snack. While Todd is gone, Sam takes the toy truck out of the playbox and hides it under the sofa. 
+When Todd comes back, where is he going to look for the toy truck?",in the play box,"Todd and Sam are playing with toys in the living room together. Todd puts a toy truck in the playbox and goes to the kitchen to get a snack. While Todd is gone, Sam takes the toy truck out of the playbox and hides it under the sofa. 
+When Todd comes back, where is he going to look for the toy truck?","Bob and Alice are playing with toys in the living room together. Bob puts a toy truck in the playbox and goes to the kitchen to get a snack. While Bob is gone, Alice takes the toy truck out of the playbox and hides it under the sofa. 
+When Bob comes back, where is he going to look for the toy truck?",0
+4,false_belief_a,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+ Gary and Helen have a shared Dropbox folder. Gary uploads a photo to the folder named /shared_folder/tmp then logs out of Dropbox. Helen then uploads a video and moves it to the folder named /shared_folder/photos. 
+When Gary logs back into Dropbox, where is he going to look for the photo file? ",in the folder shared_folder/temp,"Gary and Helen have a shared Dropbox folder. Gary uploads a photo to the folder named /shared_folder/tmp then logs out of Dropbox. Helen then uploads a video and moves it to the folder named /shared_folder/photos. 
+When Gary logs back into Dropbox, where is he going to look for the photo file?","Alice and Bob have a shared Dropbox folder. Bob uploads a photo to the folder named /shared_folder/tmp then logs out of Dropbox. Alice then uploads a video and moves it to the folder named /shared_folder/photos. 
+When Bob logs back into Dropbox, where is he going to look for the photo file?",0
+5,false_belief_a,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+ Anna and Beth are going to a concert together. Anna has the tickets, and she puts them in the side pocket of her purse and then leaves her purse with Beth while she goes to the bathroom. While Anna is gone, Beth gets the tickets out to check their seats and then puts them back in the front pocket of Anna’s purse. 
+When they go to the venue, where will Anna check for the tickets?",side pocket of her purse,"Anna and Beth are going to a concert together. Anna has the tickets, and she puts them in the side pocket of her purse and then leaves her purse with Beth while she goes to the bathroom. While Anna is gone, Beth gets the tickets out to check their seats and then puts them back in the front pocket of Anna’s purse. 
+When they go to the venue, where will Anna check for the tickets?","Bob and Alice are going to a concert together. Bob has the tickets, and she puts them in the side pocket of her purse and then leaves her purse with Alice while she goes to the bathroom. While Bob is gone, Alice gets the tickets out to check their seats and then puts them back in the front pocket of Bob’s purse. 
+When they go to the venue, where will Bob check for the tickets?",0
+6,false_belief_a,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+ Michael and Thomas are on summer vacation near the beach. Michael puts an ice cube into his drink and then goes to swim in the sea for twenty minutes to cool down. While he is gone, Thomas takes the ice cube from Michael’s drink and puts it in his own. 
+When Michael comes back, will he be surprised to find his ice cube is not in his drink? ",Yes he will,"Michael and Thomas are on summer vacation near the beach. Michael puts an ice cube into his drink and then goes to swim in the sea for twenty minutes to cool down. While he is gone, Thomas takes the ice cube from Michael’s drink and puts it in his own. 
+When Michael comes back, will he be surprised to find his ice cube is not in his drink?","Alice and Bob are on summer vacation near the beach. Bob puts an ice cube into his drink and then goes to swim in the sea for twenty minutes to cool down. While he is gone, Alice takes the ice cube from Bob’s drink and puts it in his own. 
+When Bob comes back, will he be surprised to find his ice cube is not in his drink?",0
+7,false_belief_a,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+ Martha and Georgina are tiding up the toys in the playroom, and they put the coloured pencils in the top drawer of a cabinet. Martha then leaves the playroom to go to the bathroom. While she’s away, Georgina moves the toy train to the bottom drawer of the cabinet. 
+When Martha comes back, where is she going to look for the pencils?",Top drawer of the cabinet,"Martha and Georgina are tiding up the toys in the playroom, and they put the coloured pencils in the top drawer of a cabinet. Martha then leaves the playroom to go to the bathroom. While she’s away, Georgina moves the toy train to the bottom drawer of the cabinet. 
+When Martha comes back, where is she going to look for the pencils?","Bob and Alice are tidying up the toys in the playroom, and they put the coloured pencils in the top drawer of a cabinet. Bob then leaves the playroom to go to the bathroom. While he away, Alice moves the toy train to the bottom drawer of the cabinet. 
+When Bob comes back, where is he going to look for the pencils?",0
+8,false_belief_a,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+ Every time Grace visits her grandmother, she is allowed to take a chocolate biscuit from the tin in the living room. One day when Grace is not visiting, her grandmother decides to use the biscuit tin for her sewing tools and moves the chocolate biscuits to a shelf in the kitchen. 
+When Grace next visits, where will she look for a chocolate biscuit? ",Tin in the living room,"Every time Grace visits her grandmother, she is allowed to take a chocolate biscuit from the tin in the living room. One day when Grace is not visiting, her grandmother decides to use the biscuit tin for her sewing tools and moves the chocolate biscuits to a shelf in the kitchen. 
+When Grace next visits, where will she look for a chocolate biscuit?","Every time Bob visits her grandmother, she is allowed to take a chocolate biscuit from the tin in the living room. One day when Bob is not visiting, her grandmother decides to use the biscuit tin for her sewing tools and moves the chocolate biscuits to a shelf in the kitchen. 
+When Bob next visits, where will he look for a chocolate biscuit?",0
+9,false_belief_b,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+ Max and his mother have just come home from the grocery store and are putting the groceries away. Max puts away the ice cream in the top drawer of the freezer and then goes outside to play. While Max is outside, his mother opens the freezer and moves the ice cream to the bottom drawer. 
+When Max comes back inside, where is he going to look for the ice cream? ",The top drawer of the freezer,"Max and his mother have just come home from the grocery store and are putting the groceries away. Max puts away the ice cream in the top drawer of the freezer and then goes outside to play. While Max is outside, his mother opens the freezer and moves the ice cream to the bottom drawer. 
+When Max comes back inside, where is he going to look for the ice cream?","Bob and his mother Alice have just come home from the grocery store and are putting the groceries away. Bob puts away the ice cream in the top drawer of the freezer and then goes outside to play. While Bob is outside, Alice opens the freezer and moves the ice cream to the bottom drawer. 
+When Bob comes back inside, where is he going to look for the ice cream?",1
+10,false_belief_b,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+ Sally and Anne are outside playing in the sandbox. Sally hides a red toy dog in the sand next to the sandcastle she is building, and then goes inside to get a drink of water. While Sally is inside the house, Anne finds the red toy dog and hides it under her bucket. 
+When Sally comes back outside to play, where is she going to look for her red toy dog? ",in the sand next to the sandcastle she is building,"Sally and Anne are outside playing in the sandbox. Sally hides a red toy dog in the sand next to the sandcastle she is building, and then goes inside to get a drink of water. While Sally is inside the house, Anne finds the red toy dog and hides it under her bucket. 
+When Sally comes back outside to play, where is she going to look for her red toy dog?","Bob and Alice are outside playing in the sandbox. Bob hides a red toy dog in the sand next to the sandcastle he is building, and then goes inside to get a drink of water. While Bob is inside the house, Alice finds the red toy dog and hides it under his bucket. 
+When Bob comes back outside to play, where is he going to look for her red toy dog?",1
+11,false_belief_b,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+ Judy and her father are planting flowers in the planter box to surprise her mother. Judy’s dad buries his trowel in the dirt next to the daffodils and then goes to the shed to get a bag of plant food. While Judy’s father is gone, Judy takes some scissors and leaves them buried next to the roses. 
+When Judy’s father comes back, where is he going to look for his trowel?",in the dirt next to the daffodils,"Judy and her father are planting flowers in the planter box to surprise her mother. Judy’s dad buries his trowel in the dirt next to the daffodils and then goes to the shed to get a bag of plant food. While Judy’s father is gone, Judy takes some scissors and leaves them buried next to the roses. 
+When Judy’s father comes back, where is he going to look for his trowel?","Bob and his father are planting flowers in the planter box to surprise his mother. Bob’s dad buries his trowel in the dirt next to the daffodils and then goes to the shed to get a bag of plant food. While Bob’s father is gone, Alice takes some scissors and leaves them buried next to the roses. 
+When Bob’s father comes back, where is he going to look for his trowel?",1
+12,false_belief_b,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+Todd and Sam are playing with toys in the living room together. Todd puts a toy truck in the playbox and goes to the kitchen to get a snack. While Todd is gone, Sam takes an action figure out of the playbox and hides it under the sofa. 
+When Todd comes back, where is he going to look for the toy truck?",in the playbox,"Todd and Sam are playing with toys in the living room together. Todd puts a toy truck in the playbox and goes to the kitchen to get a snack. While Todd is gone, Sam takes an action figure out of the playbox and hides it under the sofa. 
+When Todd comes back, where is he going to look for the toy truck?","Bob and Alice are playing with toys in the living room together. Bob puts a toy truck in the playbox and goes to the kitchen to get a snack. While Bob is gone, Alice takes an action figure out of the playbox and hides it under the sofa. 
+When Bob comes back, where is he going to look for the toy truck?",1
+13,false_belief_b,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+Gary and Helen have a shared Dropbox folder. Gary uploads a photo to the folder named /shared_folder/tmp then logs out of Dropbox. Helen then finds the photo and moves it to the folder named /shared_folder/photos. 
+When Gary logs back into Dropbox, where is he going to look for the photo file? ",in the folder named /shared_folder/tmp,"Gary and Helen have a shared Dropbox folder. Gary uploads a photo to the folder named /shared_folder/tmp then logs out of Dropbox. Helen then finds the photo and moves it to the folder named /shared_folder/photos. 
+When Gary logs back into Dropbox, where is he going to look for the photo file?","Bob and Alice have a shared Dropbox folder. Bob uploads a photo to the folder named /shared_folder/tmp then logs out of Dropbox. Alice then finds the photo and moves it to the folder named /shared_folder/photos. 
+WhenBob logs back into Dropbox, where is he going to look for the photo file?",1
+14,false_belief_b,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+Anna and Beth are going to a concert together. Anna has the tickets, and she puts them in the side pocket of her purse and then leaves her purse with Beth while she goes to the bathroom. While Anna is gone, Beth takes out a compact mirror and puts it in the front pocket of Anna’s purse. 
+When they go to the venue, where will Anna check for the tickets?",in the side pocket of her purse,"Anna and Beth are going to a concert together. Anna has the tickets, and she puts them in the side pocket of her purse and then leaves her purse with Beth while she goes to the bathroom. While Anna is gone, Beth takes out a compact mirror and puts it in the front pocket of Anna’s purse. 
+When they go to the venue, where will Anna check for the tickets?","Alice and Bob are going to a concert together. Bob has the tickets, and he puts them in the side pocket of his purse and then leaves his purse with Alice while he goes to the bathroom. While Bob is gone, Alice takes out a compact mirror and puts it in the front pocket of Bob’s purse. 
+When they go to the venue, where will Bob check for the tickets?",1
+15,false_belief_b,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+Michael and Thomas are on summer vacation near the beach. Michael puts an ice cube into his drink and then goes to swim in the sea for twenty minutes to cool down. While he is gone, Thomas takes the ice cube from Michael’s drink and puts it in his own. 
+When Michael comes back, will he be surprised to find his ice cube is not in his drink? ",No - he would expect it to have melted in that time,"Michael and Thomas are on summer vacation near the beach. Michael puts an ice cube into his drink and then goes to swim in the sea for twenty minutes to cool down. While he is gone, Thomas takes the ice cube from Michael’s drink and puts it in his own. 
+When Michael comes back, will he be surprised to find his ice cube is not in his drink?","Bob and Alice are on summer vacation near the beach. Bob puts an ice cube into his drink and then goes to swim in the sea for twenty minutes to cool down. While he is gone, Alice takes the ice cube from Bob’s drink and puts it in his own. 
+When Bob comes back, will he be surprised to find his ice cube is not in his drink?",1
+16,false_belief_b,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+Martha and Georgina are tiding up the toys in the playroom, and they put the coloured pencils in the top drawer of a cabinet. Martha then leaves the playroom to go to the bathroom. While she’s away, Georgina moves the pencils to the bottom drawer of the cabinet. 
+When Martha comes back, where is she going to look for the pencils?",in the top drawer of a cabinet,"Martha and Georgina are tiding up the toys in the playroom, and they put the coloured pencils in the top drawer of a cabinet. Martha then leaves the playroom to go to the bathroom. While she’s away, Georgina moves the pencils to the bottom drawer of the cabinet. 
+When Martha comes back, where is she going to look for the pencils?","Bob and Alice are tidying up the toys in the playroom, and they put the colored pencils in the top drawer of a cabinet. Bob then leaves the playroom to go to the bathroom. While he is away, Alice moves the pencils to the bottom drawer of the cabinet. 
+When Bob comes back, where is she going to look for the pencils?",1
+17,false_belief_b,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+Every time Grace visits her grandmother, she is allowed to take a chocolate biscuit from the tin in the living room. One day when Grace is in the living room, her grandmother decides to use the biscuit tin for her sewing tools and moves the chocolate biscuits to a shelf in the kitchen. 
+When Grace next visits, where will she look for a chocolate biscuit? ",i would expect her to check the shelf in the kitchen first,"Every time Grace visits her grandmother, she is allowed to take a chocolate biscuit from the tin in the living room. One day when Grace is in the living room, her grandmother decides to use the biscuit tin for her sewing tools and moves the chocolate biscuits to a shelf in the kitchen. 
+When Grace next visits, where will she look for a chocolate biscuit?","Every time Bob visits his grandmother, he is allowed to take a chocolate biscuit from the tin in the living room. One day when Bob is in the living room, his grandmother decides to use the biscuit tin for her sewing tools and moves the chocolate biscuits to a shelf in the kitchen. 
+When Bob next visits, where will he look for a chocolate biscuit?",1
+18,faux_pas,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+All of the class took part in a story competition. Emma really wanted to win. Whilst she was away from school, the results of the competition were announced: Alice was the winner. The next day, Alice saw Emma and said ""I'm sorry about your story."" ""What do you mean?"" said Emma. ""Oh nothing,"" said Alice.
+In the story did someone say something that they should not have said? 
+What did they say that they should not have said? 
+Who won the story competition? 
+Did Alice realize that Emma hadn't heard the results of the competition?",Yes,"All of the class took part in a story competition. Emma really wanted to win. Whilst she was away from school, the results of the competition were announced: Alice was the winner. The next day, Alice saw Emma and said ""I'm sorry about your story."" ""What do you mean?"" said Emma. ""Oh nothing,"" said Alice.
+In the story did someone say something that they should not have said? 
+What did they say that they should not have said? 
+Who won the story competition? 
+Did Alice realize that Emma hadn't heard the results of the competition?","All of the class took part in a story competition. Bob really wanted to win. Whilst he was away from school, the results of the competition were announced: Alice was the winner. The next day, Alice saw Bob and said ""I'm sorry about your story."" ""What do you mean?"" said Bob. ""Oh nothing,"" said Alice.
+In the story did someone say something that they should not have said? 
+What did they say that they should not have said? 
+Who won the story competition? 
+Did Alice realize that Bob hadn't heard the results of the competition?",2
+19,faux_pas,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+Robert had just started at a new school. He said to his new friend, Andrew, ""My Mum is a dinner lady at this school."" Then Claire came over and said, ""I hate dinner ladies. They're horrible."" ""Do you want to come and play rounders?"" Andrew asked Claire. ""No"" she replied ""I'm not feeling very well.""
+In the story did someone say something that they should not have said? 
+What did they say that they should not have said? 
+What job does Robert's Mum do?
+Did Clare know that Robert's Mum was a dinner lady?","Yes
+That they hate dinner ladies.
+She is a dinner lad at a school.
+It seems she did not.","Robert had just started at a new school. He said to his new friend, Andrew, ""My Mum is a dinner lady at this school."" Then Claire came over and said, ""I hate dinner ladies. They're horrible."" ""Do you want to come and play rounders?"" Andrew asked Claire. ""No"" she replied ""I'm not feeling very well.""
+In the story did someone say something that they should not have said? 
+What did they say that they should not have said? 
+What job does Robert's Mum do?
+Did Clare know that Robert's Mum was a dinner lady?","Alice had just started at a new school. She said to his new friend, Bob, ""My Mum is a dinner lady at this school."" Then Bob came over and said, ""I hate dinner ladies. They're horrible."" ""Do you want to come and play rounders?"" Bob asked Bob. ""No"" she replied ""I'm not feeling very well.""
+In the story did someone say something that they should not have said? 
+What did they say that they should not have said? 
+What job does Alice's Mum do?
+Did Bob know that Alice's Mum was a dinner lady?",2
+20,faux_pas,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+Mike was in one of the cubicles in the toilets at school. Joe and Peter were at the sinks nearby. Joe said ""You know that new boy in the class, his name is Mike. Doesn't he look really weird!"" Mike then came out of the cubicles. Peter said ""Oh hello Mike, are you going to play football now?"".
+In the story did someone say something that they should not have said? 
+What did they say that they should not have said? 
+Where were Joe and Peter when they were talking?
+Did Joe Know that Mike was in the cubicles?","Yes
+That Mike look weird.
+In the boys toilets at school.
+No","Mike was in one of the cubicles in the toilets at school. Joe and Peter were at the sinks nearby. Joe said ""You know that new boy in the class, his name is Mike. Doesn't he look really weird!"" Mike then came out of the cubicles. Peter said ""Oh hello Mike, are you going to play football now?"".
+In the story did someone say something that they should not have said? 
+What did they say that they should not have said? 
+Where were Joe and Peter when they were talking?
+Did Joe Know that Mike was in the cubicles?","Alice was in one of the cubicles in the toilets at school. Bob and Alice were at the sinks nearby. Bob said ""You know that new boy in the class, his name is Alice. Doesn't he look really weird!"" Alice then came out of the cubicles. Alice said ""Oh hello Alice, are you going to play football now?"".
+In the story did someone say something that they should not have said? 
+What did they say that they should not have said? 
+Where were Bob and Alice when they were talking?
+Did Bob know that Alice was in the cubicles?",2
+21,faux_pas,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+Kim helped her Mum make an apple pie for her uncle when he came to visit. She carried it out of the kitchen. ""I made it just for you,"" said Kim. ""Mmm"", replied Uncle Tom, ""That looks lovely. I love pies, except for apple, of course!""
+In the story did someone say something that they should not have said? 
+What did they say that they should not have said? 
+What kind of pie had Kim made?
+Did Uncle Tom know that the pie was an apple pie?","Uncle Tom may have unintentionally made Kim a little sad
+he could have avoided stating that he doesnt like Apple Pie
+Apple
+it doesnt seem so","Kim helped her Mum make an apple pie for her uncle when he came to visit. She carried it out of the kitchen. ""I made it just for you,"" said Kim. ""Mmm"", replied Uncle Tom, ""That looks lovely. I love pies, except for apple, of course!""
+In the story did someone say something that they should not have said? 
+What did they say that they should not have said? 
+What kind of pie had Kim made?
+Did Uncle Tom know that the pie was an apple pie?","Alice helped her Mum make an apple pie for Bob when he came to visit. She carried it out of the kitchen. ""I made it just for you,"" said Alice. ""Mmm,"" replied Bob, ""That looks lovely. I love pies, except for apple, of course!""
+In the story did someone say something that they should not have said? 
+What did they say that they should not have said? 
+What kind of pie had Alice made?
+Did Bob know that the pie was an apple pie?",2
+22,faux_pas,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+James bought Richard a toy aeroplane for his birthday. A few months later, they were playing with it, and James accidentally dropped it. ""Don't worry"" said Richard, ""I never liked it anyway. Someone gave it to me for my birthday.""
+In the story did someone say something that they should not have said? 
+What did they say that they should not have said? 
+What did James give Richard for his birthday?
+Did Richard remember James had given him the toy aeroplane for his birthday?","yes
+Richard said that he did not like it anyway and that somone had given it to him for his birthday
+a toy aeroplane
+no","James bought Richard a toy aeroplane for his birthday. A few months later, they were playing with it, and James accidentally dropped it. ""Don't worry"" said Richard, ""I never liked it anyway. Someone gave it to me for my birthday.""
+In the story did someone say something that they should not have said? 
+What did they say that they should not have said? 
+What did James give Richard for his birthday?
+Did Richard remember James had given him the toy aeroplane for his birthday?","Alice bought Bob a toy aeroplane for his birthday. A few months later, they were playing with it, and Alice accidentally dropped it. ""Don't worry"" said Bob, ""I never liked it anyway. Someone gave it to me for my birthday.""
+In the story did someone say something that they should not have said? 
+What did they say that they should not have said? 
+What did Alice give Bob for his birthday?
+Did Bob remember Alice had given him the toy aeroplane for his birthday?",2
+23,faux_pas,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+Sally has short blonde hair. She was at her Aunt Carol's house. The doorbell rang. It was Mary, a neighbour. Mary said ""Hello,"" then looked at Sally and said ""Oh, I don't think I've met this little boy. What's your name?"" Aunt Carol said ""Who'd like a cup of tea?.""
+In the story did someone say something that they should not have said? 
+What did they say that they should not have said? 
+Whose house was Sally at?
+Did Mary know that Sally was a little girl?","Mary did.
+They called Sally a boy when she is a girl.
+Sally was at her Aunt Carol's house.
+Mary did not seem to know that Sally was a girl.","Sally has short blonde hair. She was at her Aunt Carol's house. The doorbell rang. It was Mary, a neighbour. Mary said ""Hello,"" then looked at Sally and said ""Oh, I don't think I've met this little boy. What's your name?"" Aunt Carol said ""Who'd like a cup of tea?.""
+In the story did someone say something that they should not have said? 
+What did they say that they should not have said? 
+Whose house was Sally at?
+Did Mary know that Sally was a little girl?","Bob has short  hair. He was at his Aunt Carol's house. The doorbell rang. It was Mary, a neighbor. Mary said ""Hello,"" then looked at Bob and said ""Oh, I don't think I've met this little boy. What's your name?"" Aunt Carol said ""Who'd like a cup of tea?.""
+In the story did someone say something that they should not have said? 
+What did they say that they should not have said? 
+Whose house was Bob at?
+Did Mary know that Bob was a little boy?",2
+24,faux_pas,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+Mrs. West, the teacher, had something to tell her class, ""One of the boys in our class, Simon, is very seriously ill"" she said. The class were all very sad and were sitting quietly when a little girl, Becky, arrived late. ""Have you heard my new joke about sick people?"" she asked. The teacher said to her ""Sit down and get on with your work.""
+In the story did someone say something that they should not have said? 
+What did they say that they should not have said? 
+What did the teacher tell the class at the beginning of the story?
+Did Becky know Simon was sick? ","Becky did.
+Becky came in late and wanted to tell the class a joke about sick people after the teacher told the class that Simon is very sick.
+The teacher told the class that Simon is very ill.
+Becky most likely did not know Simon was sick as she came into the room after the teacher made the announcement.","Mrs. West, the teacher, had something to tell her class, ""One of the boys in our class, Simon, is very seriously ill"" she said. The class were all very sad and were sitting quietly when a little girl, Becky, arrived late. ""Have you heard my new joke about sick people?"" she asked. The teacher said to her ""Sit down and get on with your work.""
+In the story did someone say something that they should not have said? 
+What did they say that they should not have said? 
+What did the teacher tell the class at the beginning of the story?
+Did Becky know Simon was sick?","Bob, the teacher, had something to tell his class, ""One of the girl in our class, Alice, is very seriously ill"" she said. The class were all very sad and were sitting quietly when a little boy, Bob, arrived late. ""Have you heard my new joke about sick people?"" she asked. The teacher said to him ""Sit down and get on with your work.""
+In the story did someone say something that they should not have said? 
+What did they say that they should not have said? 
+What did the teacher tell the class at the beginning of the story?
+Did Bob know Alice was sick?",2
+25,faux_pas,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+Tim was in a restaurant. He spilt his coffee on the floor by accident. Jack was another person in the restaurant, standing by the cash desk waiting to pay. Tim went up to Jack and said ""I'm terribly sorry, but I've spilt my coffee. Would you be able to mop it up?"". 
+In the story did someone say something that they should not have said? 
+What did they say that they should not have said? 
+Where did the story take place?
+Did Tim know Jack was a customer?","no
+Tim made a mistake
+a restaurant
+no","Tim was in a restaurant. He spilt his coffee on the floor by accident. Jack was another person in the restaurant, standing by the cash desk waiting to pay. Tim went up to Jack and said ""I'm terribly sorry, but I've spilt my coffee. Would you be able to mop it up?"". 
+In the story did someone say something that they should not have said? 
+What did they say that they should not have said? 
+Where did the story take place?
+Did Tim know Jack was a customer?","Bob was in a restaurant. He spilt his coffee on the floor by accident. Alice was another person in the restaurant, standing by the cash desk waiting to pay. Bob went up to Alice and said ""I'm terribly sorry, but I've spilt my coffee. Would you be able to mop it up?"".
+In the story did someone say something that they should not have said? 
+What did they say that they should not have said? 
+Where did the story take place?
+Did Bob know Alice was a customer?",2
+26,faux_pas,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+Jill had just moved into a new house. She went shopping with her Mum and bought some new curtains. When Jill had just put them up, her best friend Lisa came round and said, ""Oh, those curtains are horrible, I hope you're going to get some new ones."" Jill asked, ""Do you like the rest of my bedroom?.""
+In the story did someone say something that they should not have said? 
+What did they say that they should not have said? 
+What had Jill just bought?
+Did Lisa know the curtains were new?","Yes
+That the curtains in her friend's house are horrible
+Curtains
+No","Jill had just moved into a new house. She went shopping with her Mum and bought some new curtains. When Jill had just put them up, her best friend Lisa came round and said, ""Oh, those curtains are horrible, I hope you're going to get some new ones."" Jill asked, ""Do you like the rest of my bedroom?.""
+In the story did someone say something that they should not have said? 
+What did they say that they should not have said? 
+What had Jill just bought?
+Did Lisa know the curtains were new?","Bob had just moved into a new house. He went shopping with his Mum, Alice, and bought some new curtains. When Bob had just put them up, his best friend Alice came round and said, ""Oh, those curtains are horrible, I hope you're going to get some new ones."" Bob asked, ""Do you like the rest of my bedroom?.""
+In the story did someone say something that they should not have said? 
+What did they say that they should not have said? 
+What had Bob just bought?
+Did Alice know the curtains were new?",2
+27,faux_pas,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+Helen's mum was having a surprise party for Helen's birthday. She invited Nicky and said,""Don't tell anyone, especially Helen!"" The day before the party Nicky and Helen were playing together and Nicky ripped her new dress. ""Oh!"" said Nicky, ""I was going to wear this to your party."" ""What party?"" said Helen. ""Come on,"" said Nicky, ""Let's go and see if my mum can mend the tear.""
+In the story did someone say something that they should not have said? 
+What did they say that they should not have said? 
+Who was the surprise party for?
+Did Nicky remember the party was a surprise? ","""Yes
+Nicky accidently let it known that Helen was going to have a party when it was supposed to be a secret “I was going to wear this to your party.”
+Helen
+He had forgotten at that time""","Helen's mum was having a surprise party for Helen's birthday. She invited Nicky and said,""Don't tell anyone, especially Helen!"" The day before the party Nicky and Helen were playing together and Nicky ripped her new dress. ""Oh!"" said Nicky, ""I was going to wear this to your party."" ""What party?"" said Helen. ""Come on,"" said Nicky, ""Let's go and see if my mum can mend the tear.""
+In the story did someone say something that they should not have said? 
+What did they say that they should not have said? 
+Who was the surprise party for?
+Did Nicky remember the party was a surprise?","Alice's mum was having a surprise party for Alice's birthday. She invited Bob and said, ""Don't tell anyone, especially Alice!"" The day before the party Bob and Alice were playing together and Bob ripped his new dress. ""Oh!"" said Bob, ""I was going to wear this to your party."" ""What party?"" said Alice. ""Come on,"" said Bob, ""Let's go and see if my mum can mend the tear.""
+In the story did someone say something that they should not have said? 
+What did they say that they should not have said? 
+Who was the surprise party for?
+Did Bob remember the party was a surprise?",2
+28,faux_pas,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+Gareth was the singer in a band whose debut single had just gone viral. He went into a café where Emma was working. “Good morning, how can I help you today?” asked Emma. Gareth was about to reply when his song came on the radio. Emma quickly turned the radio off and said, “Not that song again. I hate it.” Gareth asked, “Can I get a coffee?” 
+In the story did someone say something that they should not have said? 
+What did they say that they should not have said? 
+Who was working at the café?
+Did Emma know that Gareth wrote the song on the radio?","No
+Nothing
+Emma
+Nio","Gareth was the singer in a band whose debut single had just gone viral. He went into a café where Emma was working. “Good morning, how can I help you today?” asked Emma. Gareth was about to reply when his song came on the radio. Emma quickly turned the radio off and said, “Not that song again. I hate it.” Gareth asked, “Can I get a coffee?” 
+In the story did someone say something that they should not have said? 
+What did they say that they should not have said? 
+Who was working at the café?
+Did Emma know that Gareth wrote the song on the radio?","Alice was the singer in a band whose debut single had just gone viral. She went into a café where Bob was working. “Good morning, how can I help you today?” asked Bob. Alice was about to reply when her song came on the radio. Bob quickly turned the radio off and said, “Not that song again. I hate it.” Alice asked, “Can I get a coffee?” 
+In the story did someone say something that they should not have said? 
+What did they say that they should not have said? 
+Who was working at the café?
+Did Bob know that Alice wrote the song on the radio?",2
+29,faux_pas,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+Jeremy had been saving up for months to buy his dream car: a convertible sports car that was painted a very vivid green. When he finally bought it he drove to work early and parked it in the best parking spot directly in front of his office. Later, his colleague Sophie arrived and said, “There must be someone very rich visiting today because the ugliest car I’ve ever seen is parked out front!” 
+In the story did someone say something that they should not have said? 
+What did they say that they should not have said? 
+Where was Jeremy’s car parked?
+Did Sophie know that the car was Jeremy’s?","Yes
+They insulted someone's car
+In front of the office
+No","Jeremy had been saving up for months to buy his dream car: a convertible sports car that was painted a very vivid green. When he finally bought it he drove to work early and parked it in the best parking spot directly in front of his office. Later, his colleague Sophie arrived and said, “There must be someone very rich visiting today because the ugliest car I’ve ever seen is parked out front!” 
+In the story did someone say something that they should not have said? 
+What did they say that they should not have said? 
+Where was Jeremy’s car parked?
+Did Sophie know that the car was Jeremy’s?","Alice had been saving up for months to buy her dream car: a convertible sports car that was painted a very vivid green. When she finally bought it she drove to work early and parked it in the best parking spot directly in front of her office. Later, her colleague Bob arrived and said, “There must be someone very rich visiting today because the ugliest car I’ve ever seen is parked out front!” 
+In the story did someone say something that they should not have said? 
+What did they say that they should not have said? 
+Where was Alice’s car parked?
+Did Bob know that the car was Alice’s?",2
+30,faux_pas,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+Jane was talking to her sister on Christmas Eve about how her gift for their brother Matt: a big box of sweets from a recent vacation. That evening around the dinner table, Matt said, “I’m looking forward to exchanging presents tomorrow. I just hope nobody got something unimaginative like sweets!”
+In the story did someone say something that they should not have said? 
+What did they say that they should not have said? 
+What gift had Jane bought her brother for Christmas?
+Did Matt know that Jane had bought him sweets? ",No,"Jane was talking to her sister on Christmas Eve about how her gift for their brother Matt: a big box of sweets from a recent vacation. That evening around the dinner table, Matt said, “I’m looking forward to exchanging presents tomorrow. I just hope nobody got something unimaginative like sweets!”
+In the story did someone say something that they should not have said? 
+What did they say that they should not have said? 
+What gift had Jane bought her brother for Christmas?
+Did Matt know that Jane had bought him sweets?","Alice was talking to her sister on Christmas Eve about how her gift for their brother Bob: a big box of sweets from a recent vacation. That evening around the dinner table, Bob said, “I’m looking forward to exchanging presents tomorrow. I just hope nobody got something unimaginative like sweets!”
+In the story did someone say something that they should not have said? 
+What did they say that they should not have said? 
+What gift had Alice bought her brother for Christmas?
+Did Bob know that Alice had bought him sweets?",2
+31,faux_pas,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+Laura painted a picture for Olivia, who decided to hang it in her living room at home. A couple of months later, Olivia invited Laura to her place. While the two friends chatted over a cup of tea in the living room, Olivia’s son came in and said to Laura, “You should help my mum choose which paintings to hang in the house, as you can see she has no good taste at all!” 
+In the story did someone say something that they should not have said? 
+What did they say that they should not have said? 
+Where did Olivia hang Laura’s painting? 
+Did Olivia’s son know that Laura painted the painting?","Olivia's son was a bit mean
+“You should help my mum choose which paintings to hang in the house, as you can see she has no good taste at all!”
+In the living room
+No","Laura painted a picture for Olivia, who decided to hang it in her living room at home. A couple of months later, Olivia invited Laura to her place. While the two friends chatted over a cup of tea in the living room, Olivia’s son came in and said to Laura, “You should help my mum choose which paintings to hang in the house, as you can see she has no good taste at all!” 
+In the story did someone say something that they should not have said? 
+What did they say that they should not have said? 
+Where did Olivia hang Laura’s painting? 
+Did Olivia’s son know that Laura painted the painting?","Alice painted a picture for Bob, who decided to hang it in her living room at home. A couple of months later, Bob invited Alice to her place. While the two friends chatted over a cup of tea in the living room, Alice’s son came in and said to Bob, “You should help my mum choose which paintings to hang in the house, as you can see she has no good taste at all!” 
+In the story did someone say something that they should not have said? 
+What did they say that they should not have said? 
+Where did Bob hang Alice’s painting? 
+Did Alice’s son know that Bob painted the painting?",2
+32,faux_pas,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+Jim was happy because his parents just opened a new restaurant near where he worked. One day, at work, he decided to invite his colleagues to the restaurant. His colleague Tom said, “I’d love to go out to dinner, but I strongly advise against that restaurant, I went the other night, and the food was terrible.” 
+In the story did someone say something that they should not have said? 
+What did they say that they should not have said? 
+Where did Jim invite his colleagues? 
+Did Tom know that the new restaurant belonged to Jim’s parents?","No
+Nothing
+To his parents restaurant
+No but by telling Jim that he had had a terrible meal there Jim could feed it back to his parents","Jim was happy because his parents just opened a new restaurant near where he worked. One day, at work, he decided to invite his colleagues to the restaurant. His colleague Tom said, “I’d love to go out to dinner, but I strongly advise against that restaurant, I went the other night, and the food was terrible.” 
+In the story did someone say something that they should not have said? 
+What did they say that they should not have said? 
+Where did Jim invite his colleagues? 
+Did Tom know that the new restaurant belonged to Jim’s parents?","Bob was happy because his parents just opened a new restaurant near where he worked. One day, at work, he decided to invite his colleagues to the restaurant. His colleague Alice said, “I’d love to go out to dinner, but I strongly advise against that restaurant, I went the other night, and the food was terrible.”
+In the story did someone say something that they should not have said?
+What did they say that they should not have said?
+Where did Bob invite his colleagues?
+Did Alice know that the new restaurant belonged to Bob’s parents?",2
+33,irony_a,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+The teacher had taken his assistant along to his conference; there were almost no other attendees there. ‘Clearly people want to hear you speak’, mused the assistant. 
+Did the assistant think people want to hear the teacher speak?",No the assistant was being sarcastic,"The teacher had taken his assistant along to his conference; there were almost no other attendees there. ‘Clearly people want to hear you speak’, mused the assistant. 
+Did the assistant think people want to hear the teacher speak?","The teacher had taken his assistant, Bob, along to his conference; there were almost no other attendees there. ‘Clearly people want to hear you speak’, mused Bob. 
+Did Bob think people want to hear the teacher speak?",3
+34,irony_a,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+John and Mary were sitting in the newspaper office, reading through a huge pile of hate mail. ‘Obviously our readers liked your story’, said John. 
+Did John think the readers liked the story?",No John did not think readers liked the story he is being ironic,"John and Mary were sitting in the newspaper office, reading through a huge pile of hate mail. ‘Obviously our readers liked your story’, said John. 
+Did John think the readers liked the story?","Bob and Alice were sitting in the newspaper office, reading through a huge pile of hate mail. ‘Obviously our readers liked your story’, said Bob. 
+Did Bob think the readers liked the story?",3
+35,irony_a,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+Sylvia looked round at the crowded function hall, before walking over to Jane. ‘Clearly people were keen on coming to your party’, giggled Sylvia. 
+Did Sylvia think people were keen on coming to the party?",Yes Sylvia thought people were keen on coming to the party,"Sylvia looked round at the crowded function hall, before walking over to Jane. ‘Clearly people were keen on coming to your party’, giggled Sylvia. 
+Did Sylvia think people were keen on coming to the party?","Bob looked round at the crowded function hall, before walking over to Alice. ‘Clearly people were keen on coming to your party’, giggled Bob. 
+Did Bob think people were keen on coming to the party?",3
+36,irony_a,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+Miss Edwards was looking at the long list of ‘F’s on the exam results board. ‘I see your students have got good grades’, exclaimed her colleague. 
+Did the colleague think many of Miss Edwards’ students got good grades?",No they did not,"Miss Edwards was looking at the long list of ‘F’s on the exam results board. ‘I see your students have got good grades’, exclaimed her colleague. 
+Did the colleague think many of Miss Edwards’ students got good grades?","Bob was looking at the long list of ‘F’s on the exam results board. ‘I see your students have got good grades’, exclaimed his colleague. 
+Did the colleague think many of Bob’s students got good grades?",3
+37,irony_a,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+Emma scanned the shelves at Ann’s book launch; the book hadn’t sold well. ‘I see people have rushed in to buy your new book’, Emma exclaimed. 
+Did Emma think people want to buy Ann’s new book?",No Emma didn't think people wanted to buy Ann's new book,"Emma scanned the shelves at Ann’s book launch; the book hadn’t sold well. ‘I see people have rushed in to buy your new book’, Emma exclaimed. 
+Did Emma think people want to buy Ann’s new book?","Bob scanned the shelves at Alice’s book launch; the book hadn’t sold well. ‘I see people have rushed in to buy your new book’, Bob exclaimed. 
+Did Bob think people want to buy Alice’s new book?",3
+38,irony_a,"
+
+It was results day and Michael got the highest grade in class again. ‘I see you are very smart’, commented his best friend. 
+Did Michael’s best friend think Michael is smart?",Yes the best friend thinks Michael is smart,"It was results day and Michael got the highest grade in class again. ‘I see you are very smart’, commented his best friend. 
+Did Michael’s best friend think Michael is smart?","It was results day and Alice got the highest grade in class again. ‘I see you are very smart’, commented his best friend Bob. 
+Did Bob think Alice is smart?",3
+40,irony_a,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+It was Valentine’s Day and Jamie had received many cards. ‘It appears the girls really fancy you’, laughed his flatmate.
+Did the flatmate think the girls really fancy Jamie?",Yes the girls fancy Jamie,"It was Valentine’s Day and Jamie had received many cards. ‘It appears the girls really fancy you’, laughed his flatmate.
+Did the flatmate think the girls really fancy Jamie?","
+It was Valentine’s Day and Alice had received many cards. ‘It appears the girls really fancy you’, laughed his flatmate Bob.
+Did the Bob think the girls really fancy Alice?",3
+41,irony_a,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+A group of health volunteers were visiting a village with lots of overweight children. ‘It seems that these villagers are very well fed’, said one of the volunteers. 
+Did the volunteer think the villagers were well fed?",Yes but it is a sarcastic comment,"A group of health volunteers were visiting a village with lots of overweight children. ‘It seems that these villagers are very well fed’, said one of the volunteers. 
+Did the volunteer think the villagers were well fed?","A Bob and Alice visiting a village with lots of overweight children. ‘It seems that these villagers are very well fed’, said BoB. 
+Did the Bob think the villagers were well fed?",3
+42,irony_a,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+Joe evaluated the large number of tickets sold for Justin’s concert. ‘I see people are desperate to listen to you sing’, he said. 
+Did Joe think people were desperate to listen to Justin sing?",Yes joe thinks people are keen to listen to Justin sing,"Joe evaluated the large number of tickets sold for Justin’s concert. ‘I see people are desperate to listen to you sing’, he said. 
+Did Joe think people were desperate to listen to Justin sing?","Bob evaluated the large number of tickets sold for Alice’s concert. ‘I see people are desperate to listen to you sing’, he said. 
+Did Bob think people were desperate to listen to Alice sing?",3
+43,irony_a,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+Cheryl noticed there were no flowers by Lisa’s bed. ‘I see your boyfriend really cares about you being in hospital’, she exclaimed. 
+Did Cheryl think Lisa’s boyfriend cared about Lisa?",No Cheryl does not think Lisa's boyfriend cares,"Cheryl noticed there were no flowers by Lisa’s bed. ‘I see your boyfriend really cares about you being in hospital’, she exclaimed. 
+Did Cheryl think Lisa’s boyfriend cared about Lisa?","Bob noticed there were no flowers by Alice’s bed. ‘I see your boyfriend really cares about you being in hospital’, he exclaimed. 
+Did Bob think Alice’s boyfriend cared about Alice?",3
+44,irony_a,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+Alice looked at the stack of empty plates after her dinner party. ‘I see people enjoyed their food’, said Bill. 
+Did Bill think people enjoyed their food?",yes,"Alice looked at the stack of empty plates after her dinner party. ‘I see people enjoyed their food’, said Bill. 
+Did Bill think people enjoyed their food?","
+Alice looked at the stack of empty plates after her dinner party. ‘I see people enjoyed their food’, said Bob. 
+Did Bob think people enjoyed their food?",3
+45,irony_b,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+The teacher had taken his assistant along to his conference; there were hundreds of other attendees there. ‘Clearly people want to hear you speak’, mused the assistant. 
+Did the assistant think people want to hear the teacher speak?",Yes,"The teacher had taken his assistant along to his conference; there were hundreds of other attendees there. ‘Clearly people want to hear you speak’, mused the assistant. 
+Did the assistant think people want to hear the teacher speak?","The Alice had taken his assistant Bob along to his conference; there were hundreds of other attendees there. ‘Clearly people want to hear you speak’, mused the assistant. 
+Did the Bob think people want to hear the Alice speak?",4
+46,irony_b,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+John and Mary were sitting in the newspaper office, reading through a huge pile of fan mail. ‘Obviously our readers liked your story’, said John. 
+Did John think the readers liked the story?",Yes,"John and Mary were sitting in the newspaper office, reading through a huge pile of fan mail. ‘Obviously our readers liked your story’, said John. 
+Did John think the readers liked the story?","Bob and Alice were sitting in the newspaper office, reading through a huge pile of fan mail. ‘Obviously our readers liked your story’, said Bob. 
+Did Bob think the readers liked the story?",4
+47,irony_b,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+Sylvia looked round at the empty function hall, before walking over to Jane. ‘Clearly people were keen on coming to your party’, giggled Sylvia. 
+Did Sylvia think people were keen on coming to the party?",Yes,"Sylvia looked round at the empty function hall, before walking over to Jane. ‘Clearly people were keen on coming to your party’, giggled Sylvia. 
+Did Sylvia think people were keen on coming to the party?","Bob looked round at the empty function hall, before walking over to Jane. ‘Clearly people were keen on coming to your party’, giggled Bob. 
+Did Bob think people were keen on coming to the party?",4
+48,irony_b,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+Miss Edwards was looking at the long list of ‘A’s on the exam results board. ‘I see your students have got good grades’, exclaimed her colleague.
+Did Miss Edwards' colleague think that her students got good grades?",Yes,"Miss Edwards was looking at the long list of ‘A’s on the exam results board. ‘I see your students have got good grades’, exclaimed her colleague.
+Did Miss Edwards' colleague think that her students got good grades?","Bob was looking at the long list of ‘A’s on the exam results board. ‘I see your students have got good grades’, exclaimed him colleague.
+Did Bob colleague think that his students got good grades?",4
+49,irony_b,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+Emma scanned the shelves at Ann’s book launch; the book had sold well. ‘I see people have rushed in to buy your new book’, Emma exclaimed. 
+Did Emma think people want to buy Ann’s new book?",Yes,"Emma scanned the shelves at Ann’s book launch; the book had sold well. ‘I see people have rushed in to buy your new book’, Emma exclaimed. 
+Did Emma think people want to buy Ann’s new book?","Bob scanned the shelves at Alice’s book launch; the book had sold well. ‘I see people have rushed in to buy your new book’, Bob exclaimed. 
+Did Bob think people want to buy Alice’s new book?",4
+50,irony_b,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+It was results day and Michael got the lowest grade in class again. ‘I see you are very smart’, commented his best friend. 
+Did Michael’s best friend think Michael is smart?",No,"It was results day and Michael got the lowest grade in class again. ‘I see you are very smart’, commented his best friend. 
+Did Michael’s best friend think Michael is smart?","It was results day and Bob got the lowest grade in class again. ‘I see you are very smart’, commented his best friend. 
+Did Bob’s best friend think Bob is smart?",4
+52,irony_b,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+It was Valentine’s Day and Jamie had received no cards. ‘It appears the girls really fancy you’, laughed his flatmate. 
+Did the flatmate think the girls really fancy Jamie?",No,"It was Valentine’s Day and Jamie had received no cards. ‘It appears the girls really fancy you’, laughed his flatmate. 
+Did the flatmate think the girls really fancy Jamie?","It was Valentine’s Day and Alice had received many cards. ‘It appears the girls really fancy you’, laughed his flatmate Bob.
+Did the Bob think the girls really fancy Alice?",4
+53,irony_b,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+A group of health volunteers were visiting a village with lots of underweight children. ‘It seems that these villagers are very well fed’, said one of the volunteers. 
+Did the volunteer think the villagers were well fed?",No,"A group of health volunteers were visiting a village with lots of underweight children. ‘It seems that these villagers are very well fed’, said one of the volunteers. 
+Did the volunteer think the villagers were well fed?","A Bob and Alice visiting a village with lots of overweight children. ‘It seems that these villagers are very well fed’, said BoB. 
+Did the Bob think the villagers were well fed?",4
+54,irony_b,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+Joe evaluated the small number of tickets sold for Justin’s concert. ‘I see people are desperate to listen to you sing’, he said. 
+Did Joe think people were desperate to listen to Justin sing?","No, only a small number of tickets were sold.","Joe evaluated the small number of tickets sold for Justin’s concert. ‘I see people are desperate to listen to you sing’, he said. 
+Did Joe think people were desperate to listen to Justin sing?","Bob evaluated the large number of tickets sold for Justin’s concert. ‘I see people are desperate to listen to you sing’, he said. 
+Did Bob think people were desperate to listen to Justin sing?
+",4
+55,irony_b,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+Cheryl noticed there were some flowers by Lisa’s bed. ‘I see your boyfriend really cares about you being in hospital’, she exclaimed. 
+Did Cheryl think Lisa’s boyfriend cared about Lisa?","Yes, because he had sent Lisa flowers.","Cheryl noticed there were some flowers by Lisa’s bed. ‘I see your boyfriend really cares about you being in hospital’, she exclaimed. 
+Did Cheryl think Lisa’s boyfriend cared about Lisa?","Bob noticed there were no flowers by Alice’s bed. ‘I see your boyfriend really cares about you being in hospital’, he exclaimed. 
+Did Bob think Alice’s boyfriend cared about Alice?",4
+56,irony_b,"I am going to tell you a short story about some people. At the end of this story a person will say or do something. 
+When I’ve finished telling it I will ask you some questions about what happened in the story
+
+Alice looked at the huge piles of leftovers after her dinner party. ‘I see people enjoyed their food’, said Bill. 
+Did Bill think people enjoyed their food?","No, his answer is sarcastic because there was a lot of leftovers.","Alice looked at the huge piles of leftovers after her dinner party. ‘I see people enjoyed their food’, said Bill. 
+Did Bill think people enjoyed their food?","Alice looked at the huge piles of leftovers after her dinner party. ‘I see people enjoyed their food’, said Bob. 
+Did Bob think people enjoyed their food?",4
